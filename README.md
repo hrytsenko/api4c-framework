@@ -2,7 +2,7 @@
 
 A framework for governing APIs.
 
-Published at [API4C Framework](https://hrytsenko.github.io/api4c-framework/).
+Published at [API4C Framework](https://hrytsenko.github.io/api4c-framework/), with a [slide deck](https://hrytsenko.github.io/api4c-framework/deck/).
 
 ## Content
 
@@ -18,6 +18,8 @@ src/content/docs/
   practices/
     index.md       # practices overview
     <practice>.md  # practice page
+deck/
+  index.md         # slides
 ```
 
 - **Pillar:** An area of API governance that says what to govern and why.
@@ -28,7 +30,9 @@ src/content/docs/
 
 ```sh
 npm install
-npm run dev                 # run at http://localhost:4321/api4c-framework/
+npm run dev                 # run guide
+npm run deck                # run deck
+npm run build               # build guide and deck
 pre-commit install          # install hooks
 pre-commit run --all-files  # run hooks
 ```

@@ -13,3 +13,9 @@ A pillar page stays conceptual: it names classes of tools but no formats, produc
 A document page has two sections: intent and content. The intent says what the document defines and links the pillar that relies on it. The content treats the document as one whole with parts: guidance that applies to all parts, if any, then each part with its guidance followed by examples that highlight its key aspects.
 
 A practice is named after the artifacts it introduces. A practice page has three sections: intent, approach, and examples. The intent says what to achieve and why, names its cost, then says how the practice supports each of its pillars, linking each. The approach lists steps in the order teams take them; each step achieves a result on its own, so teams can stop after any step.
+
+## Deck
+
+The deck presents the guide, which people then read on their own. It opens with the framework, continues with the pillars, documents, and practices, each as an overview slide followed by one slide per page in the order of the guide, and closes with takeaways.
+
+A slide is not a copy of a page but serves the presentation: it can reword, summarize, and reorder the content, but it cannot contradict or extend it. When a slide needs something that the guide does not say, the guide changes first, and when the guide changes, the slides that depend on it change too.

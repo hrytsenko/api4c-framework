@@ -1,0 +1,29 @@
+/* @theme guide */
+
+@import 'default';
+
+section {
+	--accent: #3447b3;
+	font-size: 26px;
+	align-content: start;
+	padding: 56px 72px;
+}
+
+h1 {
+	color: var(--accent);
+	font-size: 1.7em;
+	margin-bottom: 0.4em;
+}
+
+li + li {
+	margin-top: 0.3em;
+}
+
+header {
+	left: 72px;
+	color: var(--accent);
+}
+
+section::after {
+	color: var(--accent);
+}
