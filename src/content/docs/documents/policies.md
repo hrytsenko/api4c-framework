@@ -7,7 +7,7 @@ sidebar:
 
 ## Intent
 
-Policies define the expectations on possible API changes and their adoption that the [continuity](/api4c-framework/pillars/continuity/) pillar relies on.
+Policies define the expectations on possible API changes and their adoption that the [continuity](/api4c-framework/pillars/continuity/) pillar relies on, so that developers know how they can evolve APIs and consumers know what to expect.
 
 ## Content
 
