@@ -7,7 +7,7 @@ sidebar:
 
 ## Intent
 
-Policies define the expectations on possible API changes and their adoption that the [continuity](/api4c-framework/pillars/continuity/) pillar relies on, so that developers know how they can evolve APIs and consumers know what to expect.
+Policies define the expectations on possible API changes and their adoption that the [continuity](../../pillars/continuity/) pillar relies on, so that developers know how they can evolve APIs and consumers know what to expect.
 
 ## Content
 
@@ -102,6 +102,6 @@ Consider the following lifecycle stages:
 - **Deprecation**: on hold but retains support until a declared sunset date.
 - **Retirement**: withdrawn and no longer usable.
 
-Mark deprecated elements in specifications, so that [detectors](/api4c-framework/pillars/continuity/) can check removals against sunset dates. Communicate deprecation and sunset timelines to consumers through the standard Deprecation ([RFC 9745](https://datatracker.ietf.org/doc/html/rfc9745)) and Sunset ([RFC 8594](https://datatracker.ietf.org/doc/html/rfc8594)) headers.
+Mark deprecated elements in specifications, so that [detectors](../../pillars/continuity/) can check removals against sunset dates. Communicate deprecation and sunset timelines to consumers through the standard Deprecation ([RFC 9745](https://datatracker.ietf.org/doc/html/rfc9745)) and Sunset ([RFC 8594](https://datatracker.ietf.org/doc/html/rfc8594)) headers.
 
 Examples: [Google: Stability Levels](https://google.aip.dev/181), [Kubernetes: Deprecation Policy](https://kubernetes.io/docs/reference/using-api/deprecation-policy/).

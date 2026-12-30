@@ -9,7 +9,7 @@ sidebar:
 >
 > — Murphy's law
 
-Consistency aims for the replicability of decisions. It relies on [guides](/api4c-framework/documents/guides/) to collect known decisions, rulesets to encode them, and linters to enforce them.
+Consistency aims for the replicability of decisions. It relies on [guides](../../documents/guides/) to collect known decisions, rulesets to encode them, and linters to enforce them.
 
 ## Concerns
 

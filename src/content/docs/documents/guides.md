@@ -7,7 +7,7 @@ sidebar:
 
 ## Intent
 
-Guides collect the decisions that the [consistency](/api4c-framework/pillars/consistency/) pillar relies on.
+Guides collect the decisions that the [consistency](../../pillars/consistency/) pillar relies on.
 
 ## Content
 

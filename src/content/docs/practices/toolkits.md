@@ -7,7 +7,7 @@ sidebar:
 
 ## Intent
 
-Reduce consumer friction with toolkits that let consumers integrate in their own languages and platforms and that absorb API changes behind stable interfaces, at the expense of supporting each language and platform. It supports the [continuity](/api4c-framework/pillars/continuity/) pillar: APIs can change without disrupting integrations, since consumers take toolkit updates without changing their code and adopt new features when they need them. It supports the [conformance](/api4c-framework/pillars/conformance/) pillar: integrations rely less on behaviors outside the contract, since toolkits expose only what specifications describe.
+Reduce consumer friction with toolkits that let consumers integrate in their own languages and platforms and that absorb API changes behind stable interfaces, at the expense of supporting each language and platform. It supports the [continuity](../../pillars/continuity/) pillar: APIs can change without disrupting integrations, since consumers take toolkit updates without changing their code and adopt new features when they need them. It supports the [conformance](../../pillars/conformance/) pillar: integrations rely less on behaviors outside the contract, since toolkits expose only what specifications describe.
 
 ## Approach
 

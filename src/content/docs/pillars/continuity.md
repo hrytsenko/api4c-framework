@@ -9,7 +9,7 @@ sidebar:
 >
 > — Postel's law
 
-Continuity aims for the compatibility of changes. It relies on [policies](/api4c-framework/documents/policies/) to define expectations and detectors to recognize changes.
+Continuity aims for the compatibility of changes. It relies on [policies](../../documents/policies/) to define expectations and detectors to recognize changes.
 
 ## Concerns
 
