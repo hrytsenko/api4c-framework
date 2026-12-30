@@ -18,6 +18,9 @@ src/content/docs/
   practices/
     index.md       # practices overview
     <practice>.md  # practice page
+src/assets/diagrams/
+  <page>.d2        # diagram specification
+  <page>.svg       # diagram rendered from it
 deck/
   index.md         # slides
 ```
@@ -32,6 +35,7 @@ deck/
 npm install
 npm run dev                 # run guide
 npm run deck                # run deck
+npm run diagrams            # render diagrams
 npm run build               # build guide and deck
 pre-commit install          # install hooks
 pre-commit run --all-files  # run hooks

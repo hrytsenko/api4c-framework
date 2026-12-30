@@ -1,0 +1,80 @@
+# The four pillars of API governance as quadrants.
+
+vars: {
+  d2-config: {
+    layout-engine: tala
+    pad: 24
+  }
+}
+
+classes: {
+  pillar: {
+    width: 200
+    height: 100
+    style: {
+      fill: "#ffffff"
+      stroke: "#3447b3"
+      font-color: "#3447b3"
+      font-size: 22
+      bold: false
+      border-radius: 8
+    }
+  }
+  axis: {
+    style: {
+      fill: "#3447b3"
+      stroke-width: 0
+      border-radius: 0
+    }
+  }
+  # Invisible boxes, because D2 does not center plain text
+  caption: {
+    width: 120
+    height: 30
+    label.near: center-center
+    style: {
+      fill: transparent
+      stroke: transparent
+      font-color: "#1f2a6b"
+      font-size: 20
+      bold: false
+    }
+  }
+}
+
+# Pillars
+consistency: Consistency {class: pillar; top: 60; left: 160}
+continuity: Continuity {class: pillar; top: 60; left: 400}
+circulation: Circulation {class: pillar; top: 200; left: 160}
+conformance: Conformance {class: pillar; top: 200; left: 400}
+
+# Horizontal axis
+x: "" {
+  class: axis
+  top: 179
+  left: 130
+  width: 500
+  height: 2
+}
+
+# Vertical axis, split to avoid overlapping shapes
+y1: "" {
+  class: axis
+  top: 40
+  left: 379
+  width: 2
+  height: 139
+}
+y2: "" {
+  class: axis
+  top: 181
+  left: 379
+  width: 2
+  height: 139
+}
+
+# Axis labels
+north: Decisions {class: caption; top: 0; left: 320}
+south: Contracts {class: caption; top: 330; left: 320}
+west: Developers {class: caption; top: 165; left: 0}
+east: Customers {class: caption; top: 165; left: 640}

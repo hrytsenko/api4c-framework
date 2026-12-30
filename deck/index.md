@@ -35,6 +35,16 @@ For **customer satisfaction**, reduce disruption for customers when APIs change:
 
 <!-- _header: Pillars -->
 
+# Quadrants
+
+The pillars differ in whom they serve, **developers** or **customers**, and in what they govern, the **decisions** that APIs share or the **contract** of each API.
+
+![w:900 Pillars as quadrants. For developers, consistency governs decisions and circulation governs contracts. For customers, continuity governs decisions and conformance governs contracts.](../src/assets/diagrams/pillars.svg)
+
+---
+
+<!-- _header: Pillars -->
+
 # Circulation
 
 > _A man with a watch knows what time it is. A man with two watches is never sure._ — Segal's law
