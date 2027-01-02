@@ -1,27 +1,18 @@
 repos:
+  - repo: https://github.com/vale-cli/vale
+    rev: v3.32.0
+    hooks:
+      - id: vale
+
+  - repo: https://github.com/lycheeverse/lychee
+    rev: lychee-v0.24.2
+    hooks:
+      - id: lychee
+        args: ["--no-progress", "deck", "src/content/docs"]
+        pass_filenames: false
+
   - repo: local
     hooks:
-      - id: zizmor
-        name: zizmor
-        entry: zizmor --no-progress .
-        language: system
-        pass_filenames: false
-        always_run: true
-
-      - id: vale
-        name: vale
-        entry: vale .
-        language: system
-        pass_filenames: false
-        always_run: true
-
-      - id: lychee
-        name: lychee
-        entry: lychee --no-progress .
-        language: system
-        pass_filenames: false
-        always_run: true
-
       - id: diagrams
         name: diagrams
         entry: node scripts/diagrams.mjs --check

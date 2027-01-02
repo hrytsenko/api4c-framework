@@ -1,4 +1,4 @@
 inputDir: deck
 output: dist/deck
 themeSet: deck/theme.css
-engine: deck/engine.mjs
+engine: scripts/marp.mjs

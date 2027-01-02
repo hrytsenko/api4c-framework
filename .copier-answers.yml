@@ -1,0 +1,8 @@
+# Changes here will be overwritten by Copier
+_commit: v0.1.2
+_src_path: https://github.com/hrytsenko/github-guide-template
+author: Anton Hrytsenko
+owner: hrytsenko
+repo: api4c-framework
+tagline: A framework for governing APIs.
+title: API4C Framework

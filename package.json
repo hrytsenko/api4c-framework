@@ -1,23 +1,19 @@
 {
   "name": "api4c-framework",
   "type": "module",
-  "version": "0.1.0",
   "private": true,
   "license": "MIT",
   "scripts": {
-    "dev": "astro dev",
-    "deck": "marp --server",
-    "diagrams": "node scripts/diagrams.mjs",
-    "build": "astro build && marp",
-    "preview": "astro preview",
-    "astro": "astro"
+    "build": "node scripts/diagrams.mjs && astro build && marp",
+    "guide": "astro dev",
+    "deck": "marp --server"
   },
   "dependencies": {
-    "@astrojs/starlight": "^0.42.8",
-    "astro": "^7.4.4"
+    "@astrojs/starlight": "^0.43.3",
+    "astro": "^7.5.2"
   },
   "devDependencies": {
-    "@d2lang/d2": "^0.5.1",
-    "@marp-team/marp-cli": "^4.5.1"
+    "@d2lang/d2": "0.5.1",
+    "@marp-team/marp-cli": "^4.5.2"
   }
 }

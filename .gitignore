@@ -1,6 +1,6 @@
-# build output
-dist/
-# astro output
-.astro/
-# dependencies
+# build packages
 node_modules/
+# build outputs
+dist/
+# astro outputs
+.astro/
